@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Thin wrapper: prints one integer x-coordinate per input image.
+set -euo pipefail
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+exec python "$HERE/infer.py" "$@"

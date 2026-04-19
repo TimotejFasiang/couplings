@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtualenvs
+.venv/
+venv/
+
+# IDE
+.idea/workspace.xml
+.idea/shelf/
+
+# Ultralytics run artifacts (if anyone retrains locally)
+runs/
+models/**/stage/
